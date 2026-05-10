@@ -1,0 +1,40 @@
+╔══════════════════════════════════════╗
+║       GENG GENG SUB_DOM SCANNER                    ║
+║     Created By: Batang_Malate_13                   ║
+╚══════════════════════════════════════╝
+
+Requirements
+Python 3.10+
+Internet connection
+
+📦 Installation
+git clone https://github.com/yourusername/subdomain-scanner.git
+cd subdomain-scanner
+
+📦Install dependencies
+pip install requests python-whois ipwhois
+
+
+▶️ Usage
+
+Run the script:
+#python test.py
+
+📌 Input example
+Enter domain: example.com
+
+[+] FOUND: http://www.example.com
+[+] IP: 93.184.216.34
+[+] Server: nginx
+[+] CMS: WordPress
+
+[ HOSTING INFO ]
+[+] Provider: Cloudflare
+
+[ PORT SCAN ]
+[+] Port Open: 80
+[+] Port Open: 443
+
+[ WHOIS INFO ]
+[+] Registrar: GoDaddy
+[+] Creation Date: 1995-08-14
